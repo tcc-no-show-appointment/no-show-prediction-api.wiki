@@ -24,10 +24,10 @@
 
 
 ## 🏥 App Management (CRUD Operacional)
-### GET   /patients/score      (Listagem dos pacientes para o cálculo individual do score) -> Linkar com a tela de pacientes
-### GET   /appointments        (Retorna dados da tabela de consultas para a listagem)
-### POST  /appointments        (Cria consulta para a tabela de consultas depois que o usuário confirmar o salvamento)
-### PATCH /appointments/feedback/{id}      (Atualiza o Log: O paciente compareceu? Sim/Não)
+### GET   /patients/score      (Listagem dos pacientes para o cálculo individual do score) -> Linkar com a tela de pacientes ⏳
+### GET   /appointments        (Retorna dados da tabela de consultas para a listagem) ⏳
+### POST  /appointments        (Cria consulta para a tabela de consultas depois que o usuário confirmar o salvamento) ⏳
+### PATCH /appointments/feedback/{id}      (Atualiza o Log: O paciente compareceu? Sim/Não) ⏳
 - Após salvar o feedback da consulta, levar o registro da tabela de consultas para a tabela de processamento, passando pelos métodos de processamento e de engenharia de features, salvando posteriormente na tabela de treinamento (no-show-lib)
 
-## 📊 Analytics & Dashboard
+## 📊 Analytics & Dashboard -> Será depois que tudo estive pronto
