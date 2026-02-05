@@ -4,13 +4,7 @@
 - 🟢 on_startup()           (Baixa 'model_latest.joblib' do Blob para RAM)
 - 🔴 on_shutdown()          (Limpa conexões)
 ### GET /health            (Liveness probe para o Azure Container Apps) ✅
-### POST /admin/reload     (Força o download de um novo modelo sem reiniciar) -> Pensar em maneiras de não ficar baixando o modelo constantemente
-
-## 🔐 Auth (Segurança) -> Não é recomendável deixar aqui, mas deixamos para não esquecer que é importante
-### POST /auth/login          (Recebe credenciais -> Retorna JWT Token) ⏳
-### POST /auth/register       (Cria novo usuário/clínica - NOVO) ⏳
-### POST /auth/refresh        (Renova o token expirado) ⏳
-### GET  /auth/me             (Retorna dados do usuário logado p/ Frontend) ⏳
+### POST /admin/reload     (Força o download de um novo modelo sem reiniciar) -> Pensar em maneiras de não ficar baixando o modelo constantemente ⏳
 
 ## 🔮 ML & Inference (O Coração)
 ### POST  /predict            (Recebe 1 agendamento -> Retorna risco %) 
@@ -29,5 +23,11 @@
 ### POST  /appointments        (Cria consulta para a tabela de consultas depois que o usuário confirmar o salvamento) ⏳
 ### PATCH /appointments/feedback/{id}      (Atualiza o Log: O paciente compareceu? Sim/Não) ⏳
 - Após salvar o feedback da consulta, levar o registro da tabela de consultas para a tabela de processamento, passando pelos métodos de processamento e de engenharia de features, salvando posteriormente na tabela de treinamento (no-show-lib)
+
+## 🔐 Auth (Segurança) -> Não é recomendável deixar aqui, mas deixamos para não esquecer que é importante
+### POST /auth/login          (Recebe credenciais -> Retorna JWT Token) ⏳
+### POST /auth/register       (Cria novo usuário/clínica - NOVO) ⏳
+### POST /auth/refresh        (Renova o token expirado) ⏳
+### GET  /auth/me             (Retorna dados do usuário logado p/ Frontend) ⏳
 
 ## 📊 Analytics & Dashboard -> Será depois que tudo estive pronto
