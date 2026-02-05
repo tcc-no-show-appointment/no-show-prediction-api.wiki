@@ -18,7 +18,6 @@
 
 
 ## 🏥 App Management (CRUD Operacional)
-### GET   /patients            (Listagem dos pacientes para o cálculo individual do score) -> Linkar com a tela de pacientes ⏳
 ### GET   /patients/score      (Listagem dos pacientes para o cálculo individual do score) -> Linkar com a tela de pacientes ⏳
 ### GET   /appointments        (Retorna dados da tabela de consultas para a listagem) ⏳
 ### POST  /appointments        (Cria consulta para a tabela de consultas depois que o usuário confirmar o salvamento) ⏳
