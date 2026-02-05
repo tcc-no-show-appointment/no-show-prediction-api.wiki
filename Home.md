@@ -7,10 +7,10 @@
 ### POST /admin/reload     (Força o download de um novo modelo sem reiniciar) -> Pensar em maneiras de não ficar baixando o modelo constantemente
 
 ## 🔐 Auth (Segurança) -> Não é recomendável deixar aqui, mas deixamos para não esquecer que é importante
-### POST /auth/login          (Recebe credenciais -> Retorna JWT Token)
-### POST /auth/register       (Cria novo usuário/clínica - NOVO)
-### POST /auth/refresh        (Renova o token expirado)
-### GET  /auth/me             (Retorna dados do usuário logado p/ Frontend)
+### POST /auth/login          (Recebe credenciais -> Retorna JWT Token) ⏳
+### POST /auth/register       (Cria novo usuário/clínica - NOVO) ⏳
+### POST /auth/refresh        (Renova o token expirado) ⏳
+### GET  /auth/me             (Retorna dados do usuário logado p/ Frontend) ⏳
 
 ## 🔮 ML & Inference (O Coração)
 ### POST  /predict            (Recebe 1 agendamento -> Retorna risco %) 
@@ -19,8 +19,8 @@
 3. Processar os dados e realizar a engenharia de features ⏳
 4. Baixar o modelo do blob storage ✅
 5. Realizar as predições ✅
-### POST  /predict/batch      (Recebe lista de agendamentos -> Retorna lista de riscos) - Adaptar o predict para aceitar a lista
-### POST  /predict/range      (Recebe 1 agendamento + 1 range de dias -> Retorna o risco de faltar em um range de dias em %), minRange=3 maxRange=5, datDesejada = 31/01 - Adaptar o predict para aceitar intervalos de data pelo parâmetro
+### POST  /predict/batch      (Recebe lista de agendamentos -> Retorna lista de riscos) - Adaptar o predict para aceitar a lista ⏳
+### POST  /predict/range      (Recebe 1 agendamento + 1 range de dias -> Retorna o risco de faltar em um range de dias em %), minRange=3 maxRange=5, datDesejada = 31/01 - Adaptar o predict para aceitar intervalos de data pelo parâmetro ⏳
 
 
 ## 🏥 App Management (CRUD Operacional)
