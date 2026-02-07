@@ -8,11 +8,11 @@
 
 ## 🔮 ML & Inference (O Coração)
 ### POST  /predict            (Recebe 1 agendamento -> Retorna risco %) 
-1. Receber as informações da predição (ajustar com os novos parâmetros) ⏳
-2. Baixar o config.yaml ⏳
-3. Processar os dados e realizar a engenharia de features ⏳
+** falta avaliar os parametros novamente pra ver o que de fato deve ou não ficar (por exemplo, atualmente o id está obrigatório)
+1. Receber as informações da predição (ajustar com os novos parâmetros) ✅
+2. Baixar o config.yaml ✅
 4. Baixar o modelo do blob storage ✅
-5. Realizar as predições ✅
+5. Realizar as predições utilizando o método predict do noshow_lib ✅
 ### POST  /predict/batch      (Recebe lista de agendamentos -> Retorna lista de riscos) - Adaptar o predict para aceitar a lista ⏳
 ### POST  /predict/range      (Recebe 1 agendamento + 1 range de dias -> Retorna o risco de faltar em um range de dias em %), minRange=3 maxRange=5, datDesejada = 31/01 - Adaptar o predict para aceitar intervalos de data pelo parâmetro ⏳
 
